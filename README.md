@@ -26,4 +26,4 @@ Lecture videos and notes will be linked here week by week.
 
 - Shalev-Shwartz & Ben-David, *Understanding Machine Learning* (2014)
 - Schuld & Petruccione, *Machine Learning with Quantum Computers*, 2nd ed. (2021)
-- Faryad, [*Quantum Algorithms from First Principles*](https://www.amazon.com/dp/B0HKKHC6HP)
+- Faryad, *Quantum Algorithms from First Principles* ([Amazon](https://www.amazon.com/dp/B0HKKHC6HP), [free PDF](https://maven.com/faryad/o/05455f))
