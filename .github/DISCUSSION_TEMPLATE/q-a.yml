@@ -1,0 +1,37 @@
+title: "[Week ?] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please replace the **?** in the title with the week number, and finish the title with your question in a few words. Ask one question per post.
+  - type: input
+    id: where
+    attributes:
+      label: Where in the course is this?
+      description: The lecture and time, the page of the notes, or the practice problem number. Write "general" if it is none of these.
+      placeholder: "Week 1 notes, page 5"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Put $ on each side of an equation within a line, and $$ on each side of an equation on its own line.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried, and where are you stuck?
+      description: One or two sentences are enough. This helps people answer at the right level.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I searched and did not find this question already answered.
+          required: true
+        - label: This is not part of a graded assignment or exam.
+          required: true
